@@ -1,8 +1,4 @@
-fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"]
+fruits = ["mango", "banana", "apple", "guava"]
 
-print("List of Fruits:")
-print(fruits)
-
-print("Elements of the List:")
 for fruit in fruits:
     print(fruit)
