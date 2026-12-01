@@ -1,8 +1,4 @@
-numbers = (10, 20, 30, 40, 50)
+fruit_tuple = ("papaya", "orange", "grapes", "pomegranate")
 
-print("Tuple:")
-print(numbers)
-
-print("Elements of the Tuple:")
-for num in numbers:
-    print(num)
+for item in fruit_tuple:
+    print(item)
