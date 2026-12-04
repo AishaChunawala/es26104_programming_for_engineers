@@ -1,8 +1,6 @@
-list1 = ["apple", "mango", "kiwi"]
-list2 = ["grapes", "pear", "plum"]
+summer_fruits = ["mango", "watermelon"]
+winter_fruits = ["orange", "chikoo"]
 
-list3 = list1 + list2
+all_fruits = summer_fruits + winter_fruits
+print("Combined fruit list:", all_fruits)
 
-print("First List:", list1)
-print("Second List:", list2)
-print("Combined List:", list3)
