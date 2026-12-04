@@ -1,6 +1,6 @@
-mylist = []
+fruit_basket = []
 
-if len(mylist) == 0:
-    print("List is Empty")
+if len(fruit_basket) == 0:
+    print("Fruit list is empty.")
 else:
-    print("List is Not Empty")
+    print("Fruit list is not empty.")
