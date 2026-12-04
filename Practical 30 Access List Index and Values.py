@@ -1,10 +1,5 @@
-fruits = ["apple", "banana", "cherry", "mango", "kiwi", "orange", "grapes", "pear", "peach", "plum", "blueberry", "raspberry", "strawberry"]
+fruits = ["apple", "mango", "kiwi"]
 
-for i, value in enumerate(fruits,  start=1):
-    print(i, value)
-
-print(i, value)
-
-print("First:", fruits[0])
-
-print("Last:", fruits[-1])
+for index, fruit in enumerate(fruits):
+    print(f"Index {index}: {fruit}")
+    
